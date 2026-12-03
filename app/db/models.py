@@ -34,3 +34,6 @@ class AlertRow(Base):
     device_id: Mapped[str] = mapped_column(String(64), ForeignKey("devices.device_id"), nullable=False)
     message: Mapped[str] = mapped_column(String(255), nullable=False)
     timestamp: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+
+
+import app.sagas.models  # noqa: F401, E402
