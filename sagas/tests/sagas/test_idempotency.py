@@ -2,11 +2,16 @@ from datetime import timedelta
 
 from sqlalchemy import func, select
 
-from app.sagas.models import OutboxEvent, ProbeSlotReservation, SagaExecution, SagaIdempotency
-from app.sagas.orchestrator import TargetOnboardingSaga
-from app.sagas.outbox import OutboxDispatcher
-from app.sagas.steps import DEFAULT_STEPS
-from app.sagas.models import utc_now
+from sagas.models import (
+    OutboxEvent,
+    ProbeSlotReservation,
+    SagaExecution,
+    SagaIdempotency,
+    utc_now,
+)
+from sagas.orchestrator import TargetOnboardingSaga
+from sagas.outbox import OutboxDispatcher
+from sagas.steps import DEFAULT_STEPS
 
 
 def test_duplicate_step_delivery_allocates_one_slot_and_event(

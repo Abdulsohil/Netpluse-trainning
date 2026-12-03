@@ -15,7 +15,7 @@ from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from app.models import DeviceCreate
-from app.sagas.models import (
+from sagas.models import (
     OutboxEvent,
     SagaDeadLetter,
     SagaExecution,
@@ -23,7 +23,7 @@ from app.sagas.models import (
     SagaStepLog,
     utc_now,
 )
-from app.sagas.steps import DEFAULT_STEPS, SagaStep
+from sagas.steps import DEFAULT_STEPS, SagaStep
 
 logger = logging.getLogger(__name__)
 
