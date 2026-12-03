@@ -36,4 +36,4 @@ class AlertRow(Base):
     timestamp: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
 
 
-import app.sagas.models  # noqa: F401, E402
+import sagas.models  # noqa: F401, E402

@@ -9,7 +9,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.db.models import DeviceRow
-from app.sagas.models import AlertRule, ProbeSlotReservation
+from sagas.models import AlertRule, ProbeSlotReservation
 
 
 class SagaStepError(Exception):

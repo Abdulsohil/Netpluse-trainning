@@ -10,7 +10,7 @@ from datetime import datetime, timedelta
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.sagas.models import OutboxEvent, utc_now
+from sagas.models import OutboxEvent, utc_now
 
 
 OutboxPublisher = Callable[[str, str, dict], None]

@@ -2,7 +2,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.db.models import DeviceRow
-from app.sagas.models import (
+from sagas.models import (
     AlertRule,
     OutboxEvent,
     ProbeSlotReservation,
@@ -10,8 +10,8 @@ from app.sagas.models import (
     SagaExecution,
     SagaStepLog,
 )
-from app.sagas.orchestrator import TargetOnboardingSaga
-from app.sagas.steps import DEFAULT_STEPS, SagaStepError
+from sagas.orchestrator import TargetOnboardingSaga
+from sagas.steps import DEFAULT_STEPS, SagaStepError
 
 
 class FailingAlertStep:
